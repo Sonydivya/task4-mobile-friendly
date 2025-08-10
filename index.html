@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task 4 • Mobile-Friendly Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= Header ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">WebEdge</a>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= Main ================= -->
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Convert desktop pages to mobile-friendly</h1>
+        <p>Use CSS media queries to stack columns, scale images, and avoid overflow. Test with Chrome DevTools device toolbar.</p>
+        <a class="btn" href="#features">See checklist</a>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Laptop and phone" />
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Responsive Checklist</h2>
+        <div class="grid">
+          <div class="card"><h3>Target 768px</h3><p>Use @media (max-width: 768px) for mobile changes.</p></div>
+          <div class="card"><h3>Stack columns</h3><p>Convert multi-column layouts into a single column.</p></div>
+          <div class="card"><h3>Scale images</h3><p>Use max-width: 100% so images never overflow.</p></div>
+          <div class="card"><h3>Adjust text/spacing</h3><p>Make text readable and reduce padding on phones.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="two-col container">
+      <div>
+        <h2>About this demo</h2>
+        <p>This is a desktop-first layout that becomes mobile-friendly using a single breakpoint. Replace content to adapt it to any page.</p>
+        <ul>
+          <li>Stack vertically under 768px</li>
+          <li>Reduce font sizes and padding</li>
+          <li>Fix scrolling/overflow issues</li>
+          <li>Make images fluid</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1529336953121-4e271a9675e1?q=80&w=1200&auto=format&fit=crop" alt="Phone in hand" />
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <p>Built for <strong>Task 4: Media Queries</strong>. Resize the browser to test.</p>
+    </div>
+  </footer>
+</body>
+</html>
